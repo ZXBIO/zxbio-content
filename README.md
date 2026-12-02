@@ -1,6 +1,6 @@
 # zxbio-content
 
-Bio小菜鸟 / BioRookies 公众号文章的配图托管仓库。
+公众号文章的配图托管仓库。
 
 ## 目录说明
 
